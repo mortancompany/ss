@@ -1,0 +1,12 @@
+{
+  "name": "Remix: GazeteciAI",
+  "description": "Yapay zeka destekli haber analizi, akıllı özetleme, ve konuşkan asistan platformu.",
+  "requestFramePermissions": [
+    "display-capture",
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

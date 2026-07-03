@@ -1,0 +1,222 @@
+{
+  "users": [
+    [
+      "user_demo",
+      {
+        "user_id": "user_demo",
+        "email": "demo@gazete.com",
+        "password": "demo123",
+        "name": "Demo Gazeteci",
+        "credits": 100,
+        "status": "active",
+        "created_at": "2026-06-14T18:00:05.065Z"
+      }
+    ],
+    [
+      "user_admin",
+      {
+        "user_id": "user_admin",
+        "email": "admin@gazete.com",
+        "password": "admin123",
+        "name": "Sistem Yöneticisi",
+        "credits": 9999,
+        "status": "active",
+        "created_at": "2026-06-14T18:00:05.066Z"
+      }
+    ],
+    [
+      "D6vYb2HSDwUSuFWpfaYFhpYkn7N2",
+      {
+        "user_id": "D6vYb2HSDwUSuFWpfaYFhpYkn7N2",
+        "email": "admin@gazete.com",
+        "name": "admin",
+        "credits": 40,
+        "status": "active",
+        "created_at": "2026-06-13T13:34:17.866Z"
+      }
+    ]
+  ],
+  "sessions": [
+    [
+      "eyJhbGciOiJSUzI1NiIsImtpZCI6Ijc5OTRiNGYzMTU2MzJiMjk3NzAwNmQ5M2U5NGIyYWNiZTMwNWZlNDYiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vZ2VuLWxhbmctY2xpZW50LTA3ODc0MTQ1NTgiLCJhdWQiOiJnZW4tbGFuZy1jbGllbnQtMDc4NzQxNDU1OCIsImF1dGhfdGltZSI6MTc4MTM1NTQ4NSwidXNlcl9pZCI6IkQ2dlliMkhTRHdVU3VGV3BmYVlGaHBZa243TjIiLCJzdWIiOiJENnZZYjJIU0R3VVN1RldwZmFZRmhwWWtuN04yIiwiaWF0IjoxNzgxMzU1NDg1LCJleHAiOjE3ODEzNTkwODUsImVtYWlsIjoiYWRtaW5AZ2F6ZXRlLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJlbWFpbCI6WyJhZG1pbkBnYXpldGUuY29tIl19LCJzaWduX2luX3Byb3ZpZGVyIjoicGFzc3dvcmQifX0.LfgR9o0xNTdwpcUJZsTdD3Y1wA5tbHFvEvgdAnWcbyBN2NIWjPwD0TsIMtONuo0IYiig4GRbHW9SY24l9YruKLSZIf2OjWmkdE5_F9jMM4B8uiflvzs63ASSVbLyiRX8YUhYzwwGMimfJgoXdOUAXlhEslNGYh_q283COcehLu8nc9b9EFTwVa5yWhdZKDf3GRf_LfrWPKQ4nmaiRShnn4Xb6AFxz8gubEhPeDnlmEo_lkMSp-3cCPG8H7dlHk3xWCflGC9FK60zcYvtdZ1qApjNH-SAHQFptxh5xIdbZZSXJQkHvphDf6OAZL-5ZhcAQFbajSNQv1hMcD5_TQgIkQ",
+      "D6vYb2HSDwUSuFWpfaYFhpYkn7N2"
+    ],
+    [
+      "eyJhbGciOiJSUzI1NiIsImtpZCI6Ijc5OTRiNGYzMTU2MzJiMjk3NzAwNmQ5M2U5NGIyYWNiZTMwNWZlNDYiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vZ2VuLWxhbmctY2xpZW50LTA3ODc0MTQ1NTgiLCJhdWQiOiJnZW4tbGFuZy1jbGllbnQtMDc4NzQxNDU1OCIsImF1dGhfdGltZSI6MTc4MTM1NTQ4NSwidXNlcl9pZCI6IkQ2dlliMkhTRHdVU3VGV3BmYVlGaHBZa243TjIiLCJzdWIiOiJENnZZYjJIU0R3VVN1RldwZmFZRmhwWWtuN04yIiwiaWF0IjoxNzgxMzkxNjExLCJleHAiOjE3ODEzOTUyMTEsImVtYWlsIjoiYWRtaW5AZ2F6ZXRlLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJlbWFpbCI6WyJhZG1pbkBnYXpldGUuY29tIl19LCJzaWduX2luX3Byb3ZpZGVyIjoicGFzc3dvcmQifX0.LkVtj1vJqu2IinQXdYwPU_fgvS9Ta3B9Ztpr34KrAwrmY1gvlLnbP_Nx63lSfGsZKOCb7qjfOzWEL34ZzOyd_stJHYm81N44lPo7qQ49UPffmXDrhbjT8YC6KSdsCuqDAMvrZrMXK6ld4ltEw7hZ-akFdvRmrt9RC9-PkOOEXhGWLM6bI2VugnZzttfI1raNvDwpXn-StfLAruw-JgSmanphwPM-C3EjOOb3E9SjTXSLFHl3Td2yGiGhU_9AeysBCgBsj5kxEF4CuuTOLMFL734LLocBaQxeKk2j-deUBeKwbioQ8jJJh2UqvjV7Nqk-1UgddSeCOuYtevydIdgy2A",
+      "D6vYb2HSDwUSuFWpfaYFhpYkn7N2"
+    ],
+    [
+      "eyJhbGciOiJSUzI1NiIsImtpZCI6Ijc5OTRiNGYzMTU2MzJiMjk3NzAwNmQ5M2U5NGIyYWNiZTMwNWZlNDYiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vZ2VuLWxhbmctY2xpZW50LTA3ODc0MTQ1NTgiLCJhdWQiOiJnZW4tbGFuZy1jbGllbnQtMDc4NzQxNDU1OCIsImF1dGhfdGltZSI6MTc4MTM1NTQ4NSwidXNlcl9pZCI6IkQ2dlliMkhTRHdVU3VGV3BmYVlGaHBZa243TjIiLCJzdWIiOiJENnZZYjJIU0R3VVN1RldwZmFZRmhwWWtuN04yIiwiaWF0IjoxNzgxMzk0OTEyLCJleHAiOjE3ODEzOTg1MTIsImVtYWlsIjoiYWRtaW5AZ2F6ZXRlLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJlbWFpbCI6WyJhZG1pbkBnYXpldGUuY29tIl19LCJzaWduX2luX3Byb3ZpZGVyIjoicGFzc3dvcmQifX0.fZ431BZfIXgGWQvE6RML6dZoQnFbIv6aljBG38SrxQScVNnP9uqbm8uX29dURF_4CDShzyIr4DBQlaGydjpkMarL5OzefXS0j2zJIWj3qdnrkGaTaIiLkBwjePbgQbvK64rlHrcBqV-nJlaQH6ZbSMSHiZYMPR3dk8pkdG-WydesWhjWvr5Xmaz0zryQOcaxKuYQtPjHdHrCMrGCNzjlOH_-jRtorlwJZ_SK4Z308l6UhY6fWj7KGwKBX6pgHMuPiLos9EwEf6eApPN_6ehyMa46Hp5fGbUQIqlK8jy9WaXy2K2N9CpNjBWrne48pL_oSgZR8sh2BBLDf6pFYC4A1g",
+      "D6vYb2HSDwUSuFWpfaYFhpYkn7N2"
+    ]
+  ],
+  "summaries": [],
+  "conversations": [
+    [
+      "app_1781394511976",
+      {
+        "conversation_id": "app_1781394511976",
+        "user_id": "D6vYb2HSDwUSuFWpfaYFhpYkn7N2",
+        "assistant_id": "kose-yazari",
+        "title": "Yazı Taslağı",
+        "created_at": "2026-06-13T23:48:32.064Z"
+      }
+    ],
+    [
+      "app_1781396927956",
+      {
+        "conversation_id": "app_1781396927956",
+        "user_id": "D6vYb2HSDwUSuFWpfaYFhpYkn7N2",
+        "assistant_id": "haber-yazma",
+        "title": "SEO Başlık Üretici",
+        "created_at": "2026-06-14T00:28:48.079Z"
+      }
+    ]
+  ],
+  "messages": [
+    {
+      "message_id": "msg_57b18b8b3c376381015ffc64",
+      "conversation_id": "app_1781394511976",
+      "sender": "user",
+      "text": "Ben bir köşe yazarıyım. Bana \"yapay zeka ve gelecek\" hakkında bir köşe yazısı taslağı hazırlar mısın?\n        \nYazı Tonu: Analitik ve Düşündürücü\nYaklaşık Uzunluk: Kısa (300-500 Kelime)\nHedef Kitle: Uzmanlar ve Akademik\nYazı Yapısı: Görüş / Karşıt Görüş\nBakış Açısı: 3. Tekil Şahıs (O/Onlar)\nBiçim: Ara Başlıklı\n\nLütfen yazıyı uygun başlıklarla ve paragraflarla yapılandır. Sadece taslak değil, tam metne yakın, editoryal kalitede bir çıktı ver.\n Yazıya çok güçlü ve okuyucuyu yakalayan bir giriş (hook) ile başla. Yazının sonuna, okuyucuyu düşünmeye sevk edecek veya tartışma yaratacak güçlü bir kapanış sorusu/mesajı ekle.",
+      "created_at": "2026-06-13T23:48:32.064Z"
+    },
+    {
+      "message_id": "msg_22974923a9b2d99c47368bec",
+      "conversation_id": "app_1781394511976",
+      "sender": "assistant",
+      "text": "Harika bir konu! Yapay zeka, tartışmasız çağımızın en dönüştürücü güçlerinden biri. \"Analitik ve Düşündürücü\" bir tonla, \"uzmanlar ve akademik\" hedef kitleye yönelik, görüş/karşıt görüş yapısında ve 3. tekil şahıs bakış açısıyla hazırladığım köşe yazısı taslağınız aşağıdadır.\n\n---\n\n### **Yapay Zeka Paradoksu: Sınırsız Potansiyel ve Kestirilemez Riskler**\n\nHer yeni teknolojik devrimin şafağında olduğu gibi, yapay zeka da insanlığın kolektif hayal gücünü ve derin endişelerini aynı anda kamçılamaktadır. Günlük yaşamın görünmez dokusundan bilimsel araştırmaların en çetin cephelerine kadar sızan yapay zeka, sadece bir araca indirgenemeyecek denli karmaşık bir fenomendir. O, hem mevcut paradigmayı kökten dönüştürme vaadiyle ışıldayan bir umut ışığı hem de etik ve ontolojik sınırları zorlayan bilinmezliklerle dolu bir Pandora Kutusu olarak beliriyor. Bu yazıda, yapay zekanın gelecek için taşıdığı potansiyeli ve beraberindeki riskleri analitik bir perspektifle ele alacak, uzman ve akademik çevrelerin tartışmalarına bir pencere açacağız.\n\n#### **Yapay Zekanın Yükselişi ve Vaatleri**\nYapay zekanın yükselişi, küresel çapta eşi benzeri görülmemiş bir inovasyon dalgası yaratmıştır. Özellikle makine öğrenmesi ve derin öğrenme algoritmalarındaki ilerlemeler, sağlıkta teşhisten kişiselleştirilmiş eğitime, lojistikten iklim modellemesine kadar pek çok alanda devrim niteliğinde çözümler sunmaktadır. Otomasyon, verimlilik artışı ve karmaşık problemlerin çözümündeki insanüstü yetenekleri sayesinde, yapay zekanın insanlığın refah seviyesini yükseltme, erişilemez görünen bilimsel sınırları aşma ve monoton görevleri üstlenerek bireye daha yaratıcı alanlar açma potansiyeli tartışılmazdır. Birçok akademisyen, yapay zekayı bir sonraki endüstriyel devrimin itici gücü olarak konumlandırmakta, bunun gelecekteki ekonomik büyümeyi ve toplumsal ilerlemeyi tetikleyeceğini öngörmektedir.\n\n#### **Endişeler ve Etik Çıkmazlar**\nAncak bu parlak vaatlerin ardında, ciddi endişeler ve derin etik çıkmazlar yatmaktadır. İşgücü piyasasında robotların ve algoritmaların insan emeğinin yerini almasıyla ortaya çıkacak potansiyel toplumsal eşitsizlikler, yapay zekanın \"kara kutu\" doğası nedeniyle karar alma süreçlerindeki şeffaflık eksikliği ve mevcut önyargıları pekiştirme riski, akademik çevrelerde hararetle tartışılan konuların başında gelmektedir. Ayrıca, kişisel verilerin korunması, otonom silah sistemlerinin geliştirilmesi ve nihayetinde yapay genel zekanın (AGI) insan kontrolünden çıkma ihtimali gibi senaryolar, sadece fütüristik spekülasyonlar olmanın ötesinde, acil müdahale gerektiren etik ve güvenlik sorunları olarak öne çıkmaktadır. Bazı düşünürler, yapay zekanın evriminin insanlığın varoluşsal bir sınavı olduğunu savunmaktadır.\n\n#### **Geleceğe Yönelik Yönetişim ve İnsan Rolü**\nYapay zekanın bu ikili doğası göz önüne alındığında, geleceğe yönelik stratejiler belirlemek hayati önem taşımaktadır. Bu, sadece teknik bir mesele olmaktan ziyade, felsefi, sosyolojik, ekonomik ve politik boyutları olan çok yönlü bir çabadır. Uluslararası işbirliği, sağlam etik çerçevelerin geliştirilmesi, şeffaflık standartlarının belirlenmesi ve yapay zeka okuryazarlığının artırılması, bu teknolojiyle sorumlu bir şekilde ilerlemenin anahtarlarıdır. İnsan, pasif bir gözlemci olmaktan ziyade, yapay zekanın tasarımı, entegrasyonu ve yönetişiminde aktif bir rol üstlenmelidir. Zira yapay zekanın geleceği, algoritmalardan çok, insanlığın değer yargıları ve kolektif bilinci tarafından şekillenecektir.\n\n#### **Sonuç**\nYapay zeka, modern çağın en büyüleyici ve aynı zamanda en tedirgin edici paradokslarından birini sunmaktadır: bir yandan sınırsız potansiyel vaat ederken, diğer yandan kestirilemez riskleri barındırır. Bu dinamik, onu sadece bir teknolojik gelişme olmaktan çıkarıp, insanlığın kendisiyle yüzleştiği, değerlerini, önceliklerini ve geleceğe dair vizyonunu yeniden tanımladığı bir ayna haline getirmektedir. Bu karmaşık yolculukta, yapay zeka sadece bir araç olmaktan öte, insanlığın kendisiyle yüzleşme biçimi midir? Ve bu yüzleşmede, kimin 'geleceği' inşa ettiğine ve bu geleceğin neye benzeyeceğine nasıl karar vereceğiz?\n\n---",
+      "created_at": "2026-06-13T23:48:48.867Z"
+    },
+    {
+      "message_id": "msg_016cfd4f6701127db2261a97",
+      "conversation_id": "app_1781396927956",
+      "sender": "user",
+      "text": "Ben bir dijital medya editörüyüm. Aşağıdaki haber metnini analiz et ve arama motoru optimizasyonu (SEO) kurallarına uygun, dikkat çekici 4 farklı başlık önerisi sun.\n        \nHedef Platform / Odak: Google News (Tıklama Odaklı)\nÖzellikle Kullanılması İstenen Anahtar Kelimeler: Belirtilmedi\nBaşlık Formatı / Tonu: Soru / Merak Uyandıran\n\nEkstra İsterler:\n\n\nHaberin Metni / Özeti:\nyapay zeka ve işsizlik",
+      "created_at": "2026-06-14T00:28:48.079Z"
+    },
+    {
+      "message_id": "msg_1eba83ef4755bc39aca1b749",
+      "conversation_id": "app_1781396927956",
+      "sender": "assistant",
+      "text": "Dijital medya editörü olarak, \"yapay zeka ve işsizlik\" gibi güncel ve ilgi çekici bir konuyu Google News odaklı, tıklama getirecek başlıklarla ele almanız oldukça yerinde. İşte SEO kurallarına uygun, merak uyandıran ve soru formatında 4 farklı başlık önerisi:\n\n1.  **Yapay Zeka İşinizi Tehdit Ediyor Mu? Gelecekte Sizi Ne Bekliyor?**\n    *   *(Anahtar kelimeler: Yapay Zeka, İş, Tehdit, Gelecek)*\n    *   *Neden tıklanır:* Okuyucunun kişisel kaygılarına doğrudan hitap eder ve belirsiz bir gelecek hakkında merak uyandırır.\n\n2.  **Yapay Zeka Yüzünden Hangi Meslekler Yok Olacak? Sizin İşiniz Tehlikede Mi?**\n    *   *(Anahtar kelimeler: Yapay Zeka, Meslekler, İş, Tehlike)*\n    *   *Neden tıklanır:* Spesifik bir endişeyi dile getirir ve okuyucunun kendi mesleğinin geleceğini sorgulamasına neden olur.\n\n3.  **İşsizlik Kapıda Mı? Yapay Zeka Gerçekten Tüm İşleri Bitirecek Mi?**\n    *   *(Anahtar kelimeler: İşsizlik, Yapay Zeka, İşler)*\n    *   *Neden tıklanır:* En büyük korkulardan birini (\"işsizlik\") net bir şekilde sorar ve konunun genel boyutunu merak ettirir.\n\n4.  **Yapay Zeka İşsizliği mi Artıracak, Yeni İşler mi Yaratacak? İşte Büyük Soru!**\n    *   *(Anahtar kelimeler: Yapay Zeka, İşsizlik, Yeni İşler, Soru)*\n    *   *Neden tıklanır:* Konunun iki farklı boyutunu (tehdit ve fırsat) bir araya getirerek dengeli ama yine de merak uyandıran bir tartışma başlatır. \"İşte Büyük Soru!\" ifadesi, okuyucuyu cevabı bulmaya teşvik eder.",
+      "created_at": "2026-06-14T00:28:58.917Z"
+    }
+  ],
+  "folders": [],
+  "savedItems": [],
+  "transactions": [],
+  "activityLogs": [
+    {
+      "timestamp": "2026-06-14T18:00:08.808Z",
+      "user": "test@example.com",
+      "action": "Asistan Sohbeti",
+      "details": "Asistan mesajı: hello...",
+      "credits_used": 2
+    },
+    {
+      "timestamp": "2026-06-14T00:28:58.917Z",
+      "user": "admin@gazete.com",
+      "action": "Asistan",
+      "details": "Haber Yazma Asistanı ile sohbet edildi: 'Ben bir dijital medya editörüy...'",
+      "credits_used": 5
+    },
+    {
+      "timestamp": "2026-06-13T23:48:48.868Z",
+      "user": "admin@gazete.com",
+      "action": "Asistan",
+      "details": "Köşe Yazarı Asistanı ile sohbet edildi: 'Ben bir köşe yazarıyım. Bana \"...'",
+      "credits_used": 5
+    },
+    {
+      "timestamp": "2026-06-13T12:31:51.753Z",
+      "user": "demo@gazete.com",
+      "action": "Giriş",
+      "details": "Kullanıcı sisteme giriş yaptı"
+    },
+    {
+      "timestamp": "2026-06-13T11:31:51.753Z",
+      "user": "admin@gazete.com",
+      "action": "Sistem",
+      "details": "Yönetici paneli başlatıldı"
+    },
+    {
+      "timestamp": "2026-06-13T22:45:10.427Z",
+      "user": "demo@gazete.com",
+      "action": "Giriş",
+      "details": "Kullanıcı sisteme giriş yaptı"
+    },
+    {
+      "timestamp": "2026-06-13T21:45:10.427Z",
+      "user": "admin@gazete.com",
+      "action": "Sistem",
+      "details": "Yönetici paneli başlatıldı"
+    },
+    {
+      "timestamp": "2026-06-13T23:28:43.674Z",
+      "user": "demo@gazete.com",
+      "action": "Giriş",
+      "details": "Kullanıcı sisteme giriş yaptı"
+    },
+    {
+      "timestamp": "2026-06-13T22:28:43.674Z",
+      "user": "admin@gazete.com",
+      "action": "Sistem",
+      "details": "Yönetici paneli başlatıldı"
+    },
+    {
+      "timestamp": "2026-06-13T23:41:24.532Z",
+      "user": "demo@gazete.com",
+      "action": "Giriş",
+      "details": "Kullanıcı sisteme giriş yaptı"
+    },
+    {
+      "timestamp": "2026-06-13T22:41:24.532Z",
+      "user": "admin@gazete.com",
+      "action": "Sistem",
+      "details": "Yönetici paneli başlatıldı"
+    },
+    {
+      "timestamp": "2026-06-13T23:41:38.012Z",
+      "user": "demo@gazete.com",
+      "action": "Giriş",
+      "details": "Kullanıcı sisteme giriş yaptı"
+    },
+    {
+      "timestamp": "2026-06-13T22:41:38.012Z",
+      "user": "admin@gazete.com",
+      "action": "Sistem",
+      "details": "Yönetici paneli başlatıldı"
+    },
+    {
+      "timestamp": "2026-06-14T16:58:56.077Z",
+      "user": "demo@gazete.com",
+      "action": "Giriş",
+      "details": "Kullanıcı sisteme giriş yaptı"
+    },
+    {
+      "timestamp": "2026-06-14T15:58:56.077Z",
+      "user": "admin@gazete.com",
+      "action": "Sistem",
+      "details": "Yönetici paneli başlatıldı"
+    },
+    {
+      "timestamp": "2026-06-14T17:00:05.066Z",
+      "user": "demo@gazete.com",
+      "action": "Giriş",
+      "details": "Kullanıcı sisteme giriş yaptı"
+    },
+    {
+      "timestamp": "2026-06-14T16:00:05.066Z",
+      "user": "admin@gazete.com",
+      "action": "Sistem",
+      "details": "Yönetici paneli başlatıldı"
+    }
+  ],
+  "apiUsage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 1706,
+    "total_cost_usd": 0.0005543249999999999,
+    "total_requests": 3
+  }
+}

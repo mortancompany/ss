@@ -1,0 +1,1065 @@
+1:body {
+2:  margin: 0;
+3:  font-family:
+4:    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu',
+5:    'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+6:  -webkit-font-smoothing: antialiased;
+7:  -moz-osx-font-smoothing: grayscale;
+8:}
+9:
+10:code {
+11:  font-family:
+12:    source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+13:}
+14:
+15::root {
+16:  --text: white;
+17:  --gray-200: #b4b8bb;
+18:  --gray-300: #80868b;
+19:  --gray-500: #5f6368;
+20:  --gray-600: #80868b;
+21:  --gray-700: #5f6368;
+22:  --gray-800: #3c4043;
+23:  --gray-900: #202124;
+24:  --gray-1000: #0a0a0a;
+25:  --border-stroke: #444444;
+26:  --accent-blue: rgb(161, 228, 242);
+27:  --accent-blue-active-bg: #001233;
+28:  --accent-blue-active: #98beff;
+29:  --accent-blue-headers: #448dff;
+30:  --accent-green: rgb(168, 218, 181);
+31:  --midnight-blue: rgb(0, 18, 51);
+32:  --blue-30: #99beff;
+33:  --accent-red: #ff4600;
+34:  --background: var(--gray-900);
+35:  --color: var(--text);
+36:  scrollbar-color: var(--gray-600) var(--gray-900);
+37:  scrollbar-width: thin;
+38:  --font-family: 'google sans' 'Space Mono', monospace;
+39:  /* Colors */
+40:  --Neutral-00: #000;
+41:  --Neutral-5: #181a1b;
+42:  --Neutral-10: #1c1f21;
+43:  --Neutral-15: #232729;
+44:  --Neutral-20: #2a2f31;
+45:  --Neutral-30: #404547;
+46:  --Neutral-50: #707577;
+47:  --Neutral-60: #888d8f;
+48:  --Neutral-80: #c3c6c7;
+49:  --Neutral-90: #e1e2e3;
+50:  --Green-500: #0d9c53;
+51:  --Green-700: #025022;
+52:  --Blue-400: #80c1ff;
+53:  --Blue-500: #1f94ff;
+54:  --Blue-800: #0f3557;
+55:  --Red-400: #ff9c7a;
+56:  --Red-500: #ff4600;
+57:  --Red-600: #e03c00;
+58:  --Red-700: #bd3000;
+59:  --card-header: #2e96ff;
+60:  --card-border: #217bfe;
+61:  --card-background: #13151a;
+62:  --card-border-radius: 16px;
+63:
+64:  --breakpoint-md: 768px;
+65:}
+66:
+67:* {
+68:  margin: 0;
+69:  padding: 0;
+70:  box-sizing: border-box;
+71:}
+72:
+73:body {
+74:  font-family: 'Google Sans Display', sans-serif;
+75:  background: var(--Neutral-00);
+76:}
+77:
+78::root {
+79:  background: var(--Neutral-00);
+80:  color: var(--text);
+81:  font-family: var(--font-family);
+82:}
+83:
+84:h1,
+85:h2,
+86:h3,
+87:h4,
+88:h5,
+89:h6 {
+90:  font-weight: normal;
+91:}
+92:
+93:li {
+94:  list-style: none;
+95:}
+96:
+97:input,
+98:textarea {
+99:  font-family: var(--font-family);
+100:  background: none;
+101:  color: white;
+102:  border: none;
+103:  outline: none;
+104:  font-size: 18px;
+105:  resize: none;
+106:  user-select: text;
+107:}
+108:
+109:input::placeholder,
+110:textarea::placeholder {
+111:  user-select: none;
+112:}
+113:
+114:select {
+115:  font-family: inherit;
+116:  padding: 10px;
+117:  border: 1px solid var(--gray-700);
+118:  background: var(--background);
+119:  color: #fff;
+120:  border-radius: 4px;
+121:  font-size: 16px;
+122:  cursor: pointer;
+123:  accent-color: var(--text);
+124:}
+125:
+126:select:focus-visible {
+127:  outline: none;
+128:}
+129:button {
+130:  font-family: var(--font-family);
+131:  background: none;
+132:  color: white;
+133:  border: none;
+134:  font-size: 16px;
+135:  cursor: pointer;
+136:  user-select: none;
+137:  display: flex;
+138:  align-items: center;
+139:  gap: 5px;
+140:
+141:  &.primary {
+142:    background: #4285f4;
+143:  }
+144:  &.icon {
+145:    font-size: 1.2em;
+146:  }
+147:}
+148:
+149:.button {
+150:  background: var(--Neutral-30);
+151:  display: inline-flex;
+152:  padding: 10px;
+153:  border-radius: 8px;
+154:  gap: 4px;
+155:  align-items: center;
+156:  justify-content: center;
+157:  color: rgba(255, 255, 255, 0.8);
+158:}
+159:
+160:.button .icon {
+161:  font-size: 1.2em;
+162:}
+163:
+164:button:focus {
+165:  outline: none;
+166:}
+167:
+168:button[disabled] {
+169:  opacity: 0.5;
+170:  cursor: not-allowed;
+171:}
+172:
+173:button .icon {
+174:  display: block;
+175:}
+176:
+177:.icon {
+178:  font-family: 'Material Symbols Outlined';
+179:  font-weight: 300;
+180:  line-height: 1;
+181:}
+182:
+183:.space-mono-regular {
+184:  font-family: 'Space Mono', monospace;
+185:  font-weight: 400;
+186:  font-style: normal;
+187:}
+188:
+189:.space-mono-bold {
+190:  font-family: 'Space Mono', monospace;
+191:  font-weight: 700;
+192:  font-style: normal;
+193:}
+194:
+195:.space-mono-regular-italic {
+196:  font-family: 'Space Mono', monospace;
+197:  font-weight: 400;
+198:  font-style: italic;
+199:}
+200:
+201:.space-mono-bold-italic {
+202:  font-family: 'Space Mono', monospace;
+203:  font-weight: 700;
+204:  font-style: italic;
+205:}
+206:
+207:.hidden {
+208:  display: none;
+209:}
+210:
+211:.flex {
+212:  display: flex;
+213:}
+214:
+215:.h-screen-full {
+216:  height: 100vh;
+217:}
+218:
+219:.w-screen-full {
+220:  width: 100vw;
+221:}
+222:
+223:.flex-col {
+224:  flex-direction: column;
+225:}
+226:
+227:header {
+228:  padding: 20px;
+229:  display: flex;
+230:  align-items: center;
+231:  justify-content: space-between;
+232:  position: fixed;
+233:  width: 100%;
+234:  z-index: 999;
+235:}
+236:
+237:header > * {
+238:  pointer-events: auto;
+239:}
+240:
+241:header:hover h1,
+242:header:hover .roomDescription,
+243:header:hover .createButton {
+244:  opacity: 1;
+245:}
+246:
+247:.simpleMode header {
+248:  opacity: 0;
+249:  transition: all 0.3s;
+250:}
+251:
+252:.simpleMode header:hover {
+253:  opacity: 1;
+254:}
+255:
+256:.streaming-console {
+257:  background: radial-gradient(ellipse at center, #0a2a43 0%, #000000 70%);
+258:  color: var(--gray-300);
+259:  display: flex;
+260:  height: 100vh;
+261:  width: 100vw;
+262:}
+263:.streaming-console a,
+264:.streaming-console a:visited,
+265:.streaming-console a:active {
+266:  color: var(--gray-300);
+267:}
+268:.streaming-console .disabled {
+269:  pointer-events: none;
+270:}
+271:.streaming-console .disabled > * {
+272:  pointer-events: none;
+273:}
+274:.streaming-console main {
+275:  position: relative;
+276:  display: flex;
+277:  flex-direction: column;
+278:  align-items: center;
+279:  justify-content: center;
+280:  flex-grow: 1;
+281:  gap: 1rem;
+282:  max-width: 100%;
+283:  overflow: hidden;
+284:}
+285:.streaming-console .main-app-area {
+286:  display: flex;
+287:  flex: 1;
+288:  align-items: center;
+289:  justify-content: center;
+290:  position: relative;
+291:  width: 100%;
+292:}
+293:.streaming-console .function-call {
+294:  position: absolute;
+295:  top: 0;
+296:  width: 100%;
+297:  height: 50%;
+298:  overflow-y: auto;
+299:}
+300:
+301:@keyframes hover {
+302:  from {
+303:    transform: translateY(0);
+304:  }
+305:  to {
+306:    transform: translateY(-3.5px);
+307:  }
+308:}
+309:@keyframes pulse {
+310:  from {
+311:    scale: 1 1;
+312:  }
+313:  to {
+314:    scale: 1.2 1.2;
+315:  }
+316:}
+317:
+318:.action-button {
+319:  display: flex;
+320:  align-items: center;
+321:  justify-content: center;
+322:  background: var(--Neutral-20);
+323:  color: var(--Neutral-60);
+324:  font-size: 1.25rem;
+325:  line-height: 1.75rem;
+326:  text-transform: lowercase;
+327:  cursor: pointer;
+328:  animation: opacity-pulse 3s ease-in infinite;
+329:  transition: all 0.2s ease-in-out;
+330:  width: 48px;
+331:  height: 48px;
+332:  border-radius: 18px;
+333:  border: 1px solid rgba(0, 0, 0, 0);
+334:  user-select: none;
+335:  cursor: pointer;
+336:}
+337:.action-button:focus {
+338:  border: 2px solid var(--Neutral-20);
+339:  outline: 2px solid var(--Neutral-80);
+340:}
+341:.action-button.outlined {
+342:  background: var(--Neutral-2);
+343:  border: 1px solid var(--Neutral-20);
+344:}
+345:.action-button .no-action {
+346:  pointer-events: none;
+347:}
+348:.action-button:hover {
+349:  background: rgba(0, 0, 0, 0);
+350:  border: 1px solid var(--Neutral-20);
+351:}
+352:.action-button.connected {
+353:  background: var(--Blue-800);
+354:  color: var(--Blue-500);
+355:}
+356:.action-button.connected:hover {
+357:  border: 1px solid var(--Blue-500);
+358:}
+359:
+360:@property --volume {
+361:  syntax: 'length';
+362:  inherit: false;
+363:  initial-value: 0px;
+364:}
+365:.disabled .mic-button:before,
+366:.mic-button.disabled:before {
+367:  background: rgba(0, 0, 0, 0);
+368:}
+369:
+370:.mic-button {
+371:  position: relative;
+372:  background-color: var(--Blue-500);
+373:  z-index: 1;
+374:  color: var(--Neutral-5);
+375:  transition: all 0.2s ease-in;
+376:}
+377:.mic-button:focus {
+378:  border: 2px solid var(--Neutral-20);
+379:  outline: 2px solid var(--Blue-500);
+380:}
+381:.mic-button:hover {
+382:  background-color: var(--Blue-400);
+383:}
+384:.mic-button:before {
+385:  position: absolute;
+386:  z-index: -1;
+387:  top: calc(var(--volume) * -1);
+388:  left: calc(var(--volume) * -1);
+389:  display: block;
+390:  content: '';
+391:  opacity: 0.35;
+392:  background-color: var(--Blue-500);
+393:  width: calc(100% + var(--volume) * 2);
+394:  height: calc(100% + var(--volume) * 2);
+395:  border-radius: 24px;
+396:  transition: all 0.02s ease-in-out;
+397:}
+398:
+399:.connect-toggle:focus {
+400:  border: 2px solid var(--Neutral-20);
+401:  outline: 2px solid var(--Neutral-80);
+402:}
+403:.connect-toggle:not(.connected) {
+404:  background-color: var(--Blue-500);
+405:  color: var(--Neutral-5);
+406:}
+407:
+408:.control-tray {
+409:  position: absolute;
+410:  bottom: 0;
+411:  left: 50%;
+412:  transform: translate(-50%, 0);
+413:  display: inline-flex;
+414:  justify-content: center;
+415:  align-items: flex-start;
+416:  gap: 8px;
+417:  padding-bottom: 18px;
+418:  z-index: 12;
+419:}
+420:.control-tray .disabled .action-button,
+421:.control-tray .action-button.disabled {
+422:  background: rgba(0, 0, 0, 0);
+423:  border: 1px solid var(--Neutral-30, #404547);
+424:  color: var(--Neutral-30);
+425:}
+426:.control-tray .connection-container {
+427:  display: flex;
+428:  flex-direction: column;
+429:  justify-content: center;
+430:  align-items: center;
+431:  gap: 4px;
+432:}
+433:.control-tray .connection-container .connection-button-container {
+434:  border-radius: 27px;
+435:  border: 1px solid var(--Neutral-30);
+436:  background: var(--Neutral-5);
+437:  padding: 10px;
+438:}
+439:.control-tray .connection-container .text-indicator {
+440:  font-size: 11px;
+441:  color: var(--Blue-500);
+442:  user-select: none;
+443:}
+444:.control-tray .connection-container:not(.connected) .text-indicator {
+445:  opacity: 0;
+446:}
+447:
+448:.actions-nav {
+449:  background: var(--Neutral-5);
+450:  border: 1px solid var(--Neutral-30);
+451:  border-radius: 27px;
+452:  display: inline-flex;
+453:  gap: 12px;
+454:  align-items: center;
+455:  overflow: clip;
+456:  padding: 10px;
+457:  transition: all 0.6s ease-in;
+458:}
+459:.actions-nav > * {
+460:  display: flex;
+461:  align-items: center;
+462:  flex-direction: column;
+463:  gap: 1rem;
+464:}
+465:
+466:@keyframes opacity-pulse {
+467:  0% {
+468:    opacity: 0.9;
+469:  }
+470:  50% {
+471:    opacity: 1;
+472:  }
+473:  100% {
+474:    opacity: 0.9;
+475:  }
+476:}
+477:
+478:.top {
+479:  width: 100%;
+480:  flex-grow: 0;
+481:  flex-shrink: 0;
+482:  height: 30px;
+483:  display: flex;
+484:  align-self: flex-end;
+485:  align-items: center;
+486:  transition: all 0.2s ease-in;
+487:}
+488:
+489:.top button {
+490:  background: transparent;
+491:  border: 0;
+492:  cursor: pointer;
+493:  font-size: 1.25rem;
+494:  line-height: 1.75rem;
+495:  padding: 4px;
+496:}
+497:
+498:.keynote-companion {
+499:  align-items: center;
+500:  display: flex;
+501:  height: 100%;
+502:  justify-content: center;
+503:  position: relative;
+504:  width: 100%;
+505:}
+506:
+507:.counter-container {
+508:  position: absolute;
+509:  right: 2rem;
+510:  top: 2rem;
+511:  z-index: 10;
+512:}
+513:
+514:/* Modal */
+515:.modalShroud {
+516:  position: fixed;
+517:  inset: 0;
+518:  display: flex;
+519:  justify-content: center;
+520:  align-items: center;
+521:  z-index: 9999;
+522:}
+523:
+524:.modalShroud .modal {
+525:  background: var(--gray-900);
+526:  border: 1px solid var(--gray-800);
+527:  border-radius: 10px;
+528:  padding: 40px;
+529:  position: relative;
+530:  width: 100%;
+531:  @media (min-width: 768px) {
+532:    max-width: 500px;
+533:  }
+534:  max-height: 80vh;
+535:  overflow: auto;
+536:  margin: 20px;
+537:}
+538:
+539:.modalShroud .modal h2 {
+540:  margin-bottom: 20px;
+541:}
+542:
+543:.modalClose {
+544:  position: absolute;
+545:  top: 10px;
+546:  right: 10px;
+547:  color: white;
+548:  font-size: 24px;
+549:}
+550:
+551:/* UserSettings */
+552:.userSettings {
+553:  max-width: 480px;
+554:  display: flex;
+555:  flex-direction: column;
+556:  gap: 20px;
+557:}
+558:
+559:.userSettings p {
+560:  font-size: 14px;
+561:
+562:  @media (min-width: 768px) {
+563:    font-size: 18px;
+564:  }
+565:  line-height: 1.5;
+566:}
+567:
+568:.userSettings form {
+569:  margin-top: 10px;
+570:  padding-top: 20px;
+571:  border-top: 1px solid var(--gray-800);
+572:}
+573:
+574:.userSettingsButton {
+575:  display: flex;
+576:  align-items: center;
+577:  gap: 6px;
+578:  color: #555;
+579:  transition: all 0.3s;
+580:  font-size: 16px;
+581:  @media (min-width: 768px) {
+582:    font-size: 18px;
+583:  }
+584:}
+585:
+586:.userSettingsButton .user-name {
+587:  display: none;
+588:  @media (min-width: 768px) {
+589:    display: block;
+590:  }
+591:}
+592:
+593:.userSettingsButton .icon {
+594:  font-size: 30px;
+595:}
+596:
+597:.userSettingsButton:hover {
+598:  color: white;
+599:}
+600:
+601:/* Form */
+602:form {
+603:  display: flex;
+604:  flex-direction: column;
+605:  gap: 20px;
+606:}
+607:
+608:form .largeInput {
+609:  font-size: 16px;
+610:  @media (min-width: 768px) {
+611:    font-size: 28px;
+612:  }
+613:  border-bottom: 1px solid var(--gray-700);
+614:}
+615:
+616:form > div,
+617:form label,
+618:form details div {
+619:  display: flex;
+620:  flex-direction: column;
+621:  gap: 10px;
+622:  user-select: none;
+623:}
+624:
+625:form details > div {
+626:  display: flex;
+627:  flex-direction: column;
+628:  gap: 30px;
+629:}
+630:
+631:form summary {
+632:  margin-bottom: 10px;
+633:  cursor: pointer;
+634:}
+635:
+636:form input,
+637:form textarea {
+638:  border: 1px solid var(--gray-700);
+639:  border-radius: 5px;
+640:  padding: 10px;
+641:  font-size: 14px;
+642:  @media (min-width: 768px) {
+643:    font-size: 18px;
+644:  }
+645:  resize: none;
+646:  line-height: 1.4;
+647:}
+648:
+649:form input:focus,
+650:form textarea:focus {
+651:  background: #111;
+652:}
+653:
+654:form textarea {
+655:  resize: none;
+656:}
+657:
+658:form hr {
+659:  margin: 20px 0;
+660:}
+661:
+662:form button:first-of-type {
+663:  margin-top: 30px;
+664:}
+665:
+666:input[type='range'] {
+667:  padding: 0;
+668:  accent-color: var(--text);
+669:  flex: 1;
+670:}
+671:
+672:.checkbox {
+673:  flex-direction: row;
+674:  color: var(--gray-600);
+675:}
+676:
+677:.temperature {
+678:  display: flex;
+679:  flex-direction: row;
+680:  align-items: center;
+681:  gap: 10px;
+682:}
+683:
+684:.temperature span {
+685:  font-family: monospace;
+686:  font-size: 14px;
+687:}
+688:
+689:.colorPicker {
+690:  display: flex;
+691:  flex-wrap: wrap;
+692:  gap: 10px;
+693:}
+694:
+695:.colorPicker li {
+696:  width: 20px;
+697:  height: 20px;
+698:  @media (min-width: 768px) {
+699:    width: 35px;
+700:    height: 35px;
+701:  }
+702:  border-radius: 100%;
+703:}
+704:
+705:.colorPicker li.active {
+706:  outline: 4px solid var(--text);
+707:}
+708:
+709:.colorPicker li button {
+710:  width: 100%;
+711:  height: 100%;
+712:  border-radius: 100%;
+713:  border: none;
+714:  cursor: pointer;
+715:}
+716:
+717:/* edit agent */
+718:
+719:.editAgent {
+720:  display: flex;
+721:  flex-direction: column;
+722:  gap: 30px;
+723:  @media (min-width: 768px) {
+724:    gap: 50px;
+725:  }
+726:}
+727:
+728:.editAgent > div:first-child {
+729:  max-width: 500px;
+730:}
+731:
+732:.editAgent > div:nth-child(2) {
+733:  display: flex;
+734:  flex-direction: column;
+735:  justify-content: center;
+736:  align-items: center;
+737:  gap: 30px;
+738:}
+739:
+740:.agentPreview {
+741:  width: 280px;
+742:  height: 280px;
+743:  background: var(--Neutral-00);
+744:  display: flex;
+745:  align-items: center;
+746:  justify-content: center;
+747:  border-radius: 10px;
+748:  pointer-events: none;
+749:  position: relative;
+750:}
+751:
+752:.agentPreview .agent {
+753:  position: static;
+754:  left: unset;
+755:  top: unset;
+756:  translate: 0 0 !important;
+757:}
+758:
+759:.voicePicker {
+760:  display: flex;
+761:  gap: 10px;
+762:  align-items: center;
+763:  justify-content: center;
+764:}
+765:
+766:.voicePicker select {
+767:  accent-color: var(--Neutral-00);
+768:  color: white;
+769:  padding: 5px;
+770:  font-size: 16px;
+771:  border-radius: 5px;
+772:}
+773:
+774:.voicePicker select:focus-visible {
+775:  outline: none;
+776:}
+777:
+778:.sleep label {
+779:  display: flex;
+780:  gap: 10px;
+781:  align-items: center;
+782:  justify-content: center;
+783:}
+784:
+785:.sleep input {
+786:  accent-color: white;
+787:}
+788:
+789:/* agenst */
+790:
+791:.roomInfo {
+792:  position: relative;
+793:}
+794:
+795:.roomInfo h1 {
+796:  font-size: 16px;
+797:  @media (min-width: 768px) {
+798:    font-size: 28px;
+799:  }
+800:  font-weight: normal;
+801:  display: flex;
+802:  align-items: center;
+803:  opacity: 0.5;
+804:  transition: all 0.2s;
+805:  text-align: left;
+806:}
+807:
+808:.roomInfo h1:hover,
+809:.roomInfo h1.active {
+810:  opacity: 1;
+811:}
+812:
+813:.roomInfo .edit {
+814:  font-size: 22px;
+815:}
+816:
+817:.roomInfo .createButton {
+818:  opacity: 1;
+819:  @media (min-width: 768px) {
+820:    opacity: 0;
+821:  }
+822:}
+823:
+824:.roomName {
+825:  display: flex;
+826:}
+827:
+828:.roomDescription {
+829:  font-size: 16px;
+830:  color: var(--gray-500);
+831:  margin-top: 10px;
+832:  width: max-content;
+833:  max-width: 380px;
+834:  line-height: 1.5;
+835:  position: absolute;
+836:  opacity: 0;
+837:  transition: opacity 0.3s;
+838:}
+839:
+840:.createButton {
+841:  transition: opacity 0.3s;
+842:  /* margin-left: 10px; */
+843:  background: var(--Blue-500);
+844:}
+845:
+846:.hint .createButton {
+847:  margin-top: 10px;
+848:}
+849:
+850:.deleteRoomButton {
+851:  background: var(--Blue-500);
+852:  font-size: 12px;
+853:  margin-top: 15px;
+854:}
+855:
+856:.roomList {
+857:  display: flex;
+858:  flex-direction: column;
+859:  gap: 10px;
+860:  position: absolute;
+861:  background: var(--gray-900);
+862:  border: 1px solid var(--gray-800);
+863:  padding: 20px;
+864:  border-radius: 8px;
+865:  width: 300px;
+866:  margin-top: 10px;
+867:  opacity: 0;
+868:  pointer-events: none;
+869:  transition: all 0.1s;
+870:  user-select: none;
+871:  max-height: 70vh;
+872:  overflow: auto;
+873:}
+874:
+875:.roomList.active {
+876:  opacity: 1;
+877:  pointer-events: auto;
+878:}
+879:
+880:.roomList h3 {
+881:  font-size: 15px;
+882:  margin-bottom: 10px;
+883:  color: var(--gray-500);
+884:}
+885:
+886:.roomList ul {
+887:  display: flex;
+888:  flex-direction: column;
+889:  gap: 10px;
+890:  border-bottom: 1px solid var(--gray-800);
+891:  padding-bottom: 20px;
+892:  margin-bottom: 5px;
+893:}
+894:
+895:.roomList li {
+896:  font-size: 22px;
+897:}
+898:
+899:.roomList li button {
+900:  color: var(--gray-500);
+901:  transition: all 0.2s;
+902:  width: 100%;
+903:}
+904:
+905:.roomList li.active button,
+906:.roomList li:hover button {
+907:  color: white;
+908:}
+909:
+910:.roomList .newRoomButton {
+911:  margin-top: 15px;
+912:}
+913:
+914:.error-screen {
+915:  display: flex;
+916:  flex-direction: column;
+917:  align-items: center;
+918:  justify-content: center;
+919:  height: 100dvh;
+920:  width: 100%;
+921:  background: black;
+922:  color: white;
+923:  gap: 48px;
+924:  position: absolute;
+925:  top: 50%;
+926:  left: 50%;
+927:  transform: translate(-50%, -50%);
+928:  z-index: 99991;
+929:}
+930:
+931:.error-screen .error-message-container,
+932:.error-screen .error-raw-message-container {
+933:  width: 100%;
+934:  text-align: center;
+935:  max-width: 650px;
+936:  padding-left: 0.5rem;
+937:  padding-right: 0.5rem;
+938:}
+939:
+940:.error-screen .close-button {
+941:  color: white;
+942:  font-size: 24px;
+943:}
+944:
+945:#ai-globe-container {
+946:  width: 90vw;
+947:  height: 90vh;
+948:  max-width: 1000px;
+949:  max-height: 1000px;
+950:  cursor: grab;
+951:  position: relative;
+952:  z-index: 2;
+953:}
+954:
+955:#ai-globe-container canvas {
+956:  display: block;
+957:}
+958:
+959:#ai-globe-container:active {
+960:  cursor: grabbing;
+961:}
+962:
+963:.language-selector-enhanced {
+964:  display: flex;
+965:  flex-direction: column;
+966:  gap: 20px;
+967:  padding: 10px;
+968:  width: 100%;
+969:}
+970:
+971:.lang-header {
+972:  display: flex;
+973:  flex-direction: column;
+974:  align-items: center;
+975:  text-align: center;
+976:  gap: 4px;
+977:}
+978:
+979:.lang-icon {
+980:  font-size: 36px;
+981:  color: var(--Blue-500);
+982:  margin-bottom: 8px;
+983:  opacity: 0.9;
+984:}
+985:
+986:.lang-header h2 {
+987:  font-size: 20px;
+988:  color: var(--text);
+989:  font-weight: 500;
+990:  letter-spacing: -0.5px;
+991:  margin: 0;
+992:}
+993:
+994:.lang-header .tr-title {
+995:  font-size: 16px;
+996:  color: var(--gray-500);
+997:  font-weight: 400;
+998:}
+999:
+1000:.lang-grid {
+1001:  display: grid;
+1002:  grid-template-columns: repeat(4, 1fr);
+1003:  gap: 16px;
+1004:  width: 100%;
+1005:}
+1006:
+1007:@media (max-width: 768px) {
+1008:  .lang-grid {
+1009:    grid-template-columns: repeat(2, 1fr);
+1010:  }
+1011:}
+1012:
+1013:@media (max-width: 480px) {
+1014:  .lang-grid {
+1015:    grid-template-columns: 1fr;
+1016:  }
+1017:}
+1018:
+1019:.lang-card {
+1020:  display: flex;
+1021:  flex-direction: column;
+1022:  align-items: center;
+1023:  justify-content: center;
+1024:  width: 100%;
+1025:  padding: 16px 12px;
+1026:  background: var(--Neutral-15);
+1027:  border: 1px solid var(--Neutral-30);
+1028:  border-radius: 12px;
+1029:  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+1030:  text-align: center;
+1031:}
+1032:
+1033:.lang-card:hover {
+1034:  background: var(--Neutral-20);
+1035:  border-color: var(--Blue-500);
+1036:  transform: translateY(-2px);
+1037:  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+1038:}
+1039:
+1040:.lang-content {
+1041:  display: flex;
+1042:  flex-direction: column;
+1043:  align-items: center;
+1044:  gap: 4px;
+1045:}
+1046:
+1047:.lang-flag {
+1048:  font-size: 28px;
+1049:  margin-bottom: 4px;
+1050:}
+1051:
+1052:.lang-title {
+1053:  font-size: 16px;
+1054:  font-weight: 500;
+1055:  color: var(--text);
+1056:}
+1057:
+1058:.lang-subtitle {
+1059:  font-size: 12px;
+1060:  color: var(--gray-500);
+1061:}
+1062:
+1063:.lang-arrow {
+1064:  display: none;
+1065:}
